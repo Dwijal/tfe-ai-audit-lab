@@ -38,3 +38,9 @@ resource "azurerm_storage_container" "audit_logs" {
   storage_account_id    = azurerm_storage_account.sa.id
   container_access_type = "private"
 }
+
+resource "azurerm_storage_container" "archive" {
+  name                  = "archive-data"
+  storage_account_id    = azurerm_storage_account.sa.id
+  container_access_type = "private"
+}
