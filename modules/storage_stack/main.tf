@@ -24,6 +24,7 @@ resource "azurerm_storage_account" "sa" {
   tags = {
     environment = var.env
     managed_by  = "hcp-terraform"
+    owner       = "dwijal"
   }
 }
 
