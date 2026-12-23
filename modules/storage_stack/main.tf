@@ -30,11 +30,11 @@ resource "azurerm_storage_account" "sa" {
 resource "azurerm_storage_container" "app_data" {
   name                  = "app-data"
   storage_account_id    = azurerm_storage_account.sa.id
-  container_access_type = "private"
+  container_access_type = "blob"
 }
 
 resource "azurerm_storage_container" "audit_logs" {
   name                  = "audit-logs"
   storage_account_id    = azurerm_storage_account.sa.id
-  container_access_type = "private"
+  container_access_type = "blob"
 }
