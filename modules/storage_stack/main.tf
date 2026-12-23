@@ -33,7 +33,7 @@ resource "azurerm_storage_container" "app_data" {
   container_access_type = "private"
 }
 
-resource "azurerm_storage_container" "audit_logs" {
+resource "azurerm_storage_container" "compliance_logs" {
   name                  = "audit-logs"
   storage_account_id    = azurerm_storage_account.sa.id
   container_access_type = "private"
